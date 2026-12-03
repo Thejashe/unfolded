@@ -1,0 +1,17 @@
+{
+  "clean-room-anti-trap-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "read_file|call_mcp_tool|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./skills/clean-room-replicate/scripts/pre_tool_guard.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

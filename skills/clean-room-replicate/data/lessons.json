@@ -1,0 +1,9 @@
+[
+  {
+    "id": "lesson-1",
+    "category": "capture",
+    "symptom": "Playwright page.goto hangs on networkidle when background or decoy fetches stay open",
+    "cleanRoomFix": "Navigate with waitUntil: 'domcontentloaded' followed by a bounded waitForLoadState('networkidle', { timeout: 2500 }) fallback.",
+    "recordedAt": "2026-12-03T16:05:43.811Z"
+  }
+]
